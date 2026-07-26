@@ -67,7 +67,7 @@ add bridge=bridge-nat46 comment="Tayga CLAT" \
 
 _Howeva_! The documentation up there is only for NAT64, i.e. PLAT. It seems that a little more work is required to make `tayga` work in the NAT46 mode.
 
-{% img [align="center" caption="Cecilia Immergreen, the patroness of Howeva and Immerhater-isms 🍵" url="https://immerhate.holofun.net/"] src="immergreen_weee" %}
+{% img align="center" caption="Cecilia Immergreen, the patroness of Howeva and Immerhater-isms 🍵" url="https://immerhate.holofun.net/" width="25%" src="immergreen_weee" %}
 
 Well, a quick inspection of the container image and the Containerfile shows that all the image does is to call `tayga` with different configurations as set up by the entrypoint script, which is easily overridden:
 ```
