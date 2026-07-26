@@ -10,6 +10,8 @@ A couple of modifications were done to enhance the tagging functionality, as ins
 - A custom layout `feeds-by-tag.xml` that provides an RSS feed that is filtered by tags
 - A custom page `tags.md` that lists every single tag in the blog
 
+A custom plugin `jekyll_img` was installed for flexibility in image formats, as I intend to use WebP images by default.
+
 In addition, the spelling for "license" has also been changed to "licence" in most of the licences and notice pages, sans the verbatim copies of the original documents.
 
 To facilitate [KaTeX](https://khan.github.io/KaTeX/) support, a custom Github workflow based on the example from the [hydejack documentation](https://hydejack.com/docs/deploy/#github-actions) is also used to build the blog.
@@ -19,6 +21,8 @@ A couple of things to note:
 
 ## Licence
 The Jekyll template [hydejack], from which this blog is constructed, is licensed under the [GNU General Public License v3.0][gplv3]. The modifications are detailed in the [Modifications](#modifications) section above in this README file.
+
+[`jekyll_img`](https://www.mslinn.com/jekyll_plugins/jekyll_img.html) (MIT Licence), [`towebp.sh` and `topng.sh`](https://www.mslinn.com/blog/2020/08/15/converting-all-images-to-webp-format.html) (Apache Licence 2.0) are all due to Mike Slinn.
 
 Unless otherwise stated, the content of this blog shall be licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License][cc-by-sa].
 

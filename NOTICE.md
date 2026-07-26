@@ -50,6 +50,14 @@ Appropriate credit as per Creative Commons licenses.
 ## Licenses
 Parts of this software are provided under separate licenses.
 
+### jekyll_img
+This software also uses portions of the
+`mslinn/jekyll_img`
+project, which is [MIT] licensed with the following copyright:
+
+> Copyright (c) 2020 Mike Slinn.
+
+
 ### Hyde
 This software also uses portions of the
 `poole/hyde`
